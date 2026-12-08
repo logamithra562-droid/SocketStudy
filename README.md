@@ -1,4 +1,6 @@
 # Ex.No:1a  			Study of Socket Programming
+# Name:Logamithra.k
+# Ref No:212225040201
 
 ## Aim: 
 To perform a study on Socket Programming
